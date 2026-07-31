@@ -1,6 +1,6 @@
 ### Hi, I'm Goutham 👋
 
-Senior Full Stack Engineer (9+ years) building scalable products in React, Node.js, TypeScript, and AWS — increasingly focused on applied AI engineering: GenAI-powered product features, prompt engineering, and AI-assisted development workflows.
+Senior Full Stack Engineer (8+ years) building scalable products in React, Node.js, TypeScript, and AWS — increasingly focused on applied AI engineering: GenAI-powered product features, prompt engineering, and AI-assisted development workflows.
 
 - 🏢 Senior Associate @ MassMutual — Solution Architect / CTO for an early-stage property-tech startup on the side
 - 🛠️ Maintain [ReactFill](https://github.com/goutham-05/react-fill) and [ReactDriver](https://github.com/goutham-05/react-driver), open-source React libraries published on npm
